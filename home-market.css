@@ -234,3 +234,29 @@
 @media(max-width:850px){#market .asset-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#market .select-row{grid-template-columns:minmax(90px,1fr) 40px minmax(70px,.8fr);grid-template-areas:'asset spark quote';gap:6px;height:66px;min-height:66px;padding:9px}#market .select-mark{display:none}#market .mini-chart,#market .mini-loading{width:40px}#market .select-row .asset-name strong{font-size:12px}#market .row-quote b{font-size:12px}}
 @media(max-width:600px){#market .asset-list{display:flex;gap:7px}#market .select-row{height:62px;min-height:62px;grid-template-columns:minmax(110px,1fr) minmax(40px,75px) minmax(85px,.7fr) 17px;grid-template-areas:'asset spark quote mark';padding:8px 12px;gap:9px}#market .select-mark{display:grid}#market .mini-chart,#market .mini-loading{width:100%;height:24px}#market .select-row .asset-icon{width:28px;height:28px;font-size:19px}#market .select-row .identity{gap:8px}#market .detail.live-detail{padding:18px 15px}#market .live-price{font-size:28px}#market .chart-frame,#market .chart-state{min-height:135px}}
 @media(prefers-reduced-motion:reduce){#market .select-row:hover{transform:none}}
+
+/* The sidebar banner and price panel share the same lower edge. */
+#market .selector-layout{align-items:stretch}
+#market .market-sidebar{display:flex;flex-direction:column;gap:14px;min-width:0}
+#market .market-sidebar .asset-list{align-self:stretch;flex:none}
+#market .market-banner{position:relative;isolation:isolate;display:flex;align-items:center;min-height:164px;flex:1;overflow:hidden;padding:22px 24px;border:1px solid #70d2ac70;border-radius:20px;background:radial-gradient(ellipse at 5% 90%,#48bc9060,transparent 58%),linear-gradient(120deg,#102e25,#173c30 60%,#1d5140);box-shadow:inset 0 1px 0 #d9ffec17,0 12px 30px #0002}
+#market .market-banner:before{content:'';position:absolute;inset:0;z-index:-1;opacity:.2;background:repeating-linear-gradient(130deg,transparent 0 21px,#b3dfd31a 22px,transparent 23px 43px);mask-image:linear-gradient(to left,transparent,#000)}
+#market .banner-copy{position:relative;z-index:2;max-width:76%}
+#market .banner-eyebrow{display:block;color:#9dd9bf;font-size:12px;line-height:1.6;margin-bottom:4px}
+#market .market-banner h3{margin:0;color:#f0fff7;font-size:21px;font-weight:800;line-height:1.6;letter-spacing:-.4px}
+#market .market-banner p{margin:4px 0 14px;color:#c0dbcf;font-size:13px;line-height:1.8}
+#market .banner-cta{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:7px 17px;border:1px solid #c6f4df;border-radius:10px;background:#edf9f2;color:#123e2d;font-size:13px;font-weight:700;text-decoration:none;transition:background .2s,color .2s,border-color .2s}
+#market .banner-cta:hover{background:#123d2e;color:#effff5;border-color:#82ccb2}
+#market .banner-cta:active{background:#0b291f}
+#market .banner-cta:focus-visible{outline:2px solid #fff;outline-offset:4px}
+#market .banner-art{position:absolute;left:-19px;top:50%;width:180px;height:180px;transform:translateY(-50%);pointer-events:none}
+#market .banner-orbit{position:absolute;inset:8px;border:1px solid #b3dfd336;border-radius:50%;transform:rotate(-30deg) scaleX(.8)}
+#market .banner-orbit:before,#market .banner-orbit:after{content:'';position:absolute;inset:17px;border:1px solid #b3dfd322;border-radius:50%}
+#market .banner-orbit:after{inset:-14px}
+#market .banner-token{position:absolute;inset:45px;display:grid;place-items:center;transform:rotate(-12deg);border:1px solid #a2edce60;border-radius:25px;background:linear-gradient(135deg,#83dab45c,#143f30b3);box-shadow:inset 0 2px 2px #ddffed30,0 15px 25px #041e2470;backdrop-filter:blur(12px)}
+#market .banner-token img{width:52px;height:52px;filter:drop-shadow(0 3px 6px #0003)}
+#market .banner-spark{position:absolute;width:9px;height:9px;background:#b3dfd3;border:2px solid #2c795b;border-radius:50%;box-shadow:0 0 14px #82ccb260}
+#market .spark-one{top:29px;left:49px}#market .spark-two{bottom:30px;right:28px;width:7px;height:7px}
+@media(min-width:851px) and (max-width:1100px){#market .market-banner{padding:18px;min-height:164px}#market .market-banner h3{font-size:19px}#market .market-banner p{max-width:185px}#market .banner-art{left:-43px;opacity:.8}}
+@media(max-width:850px){#market .market-sidebar{gap:14px}#market .market-banner{flex:none;min-height:168px;padding:22px 26px}#market .banner-art{left:18px}#market .banner-copy{max-width:75%}}
+@media(max-width:400px){#market .market-banner{padding:20px 17px}#market .market-banner h3{font-size:19px}#market .market-banner p{max-width:205px;font-size:12px}#market .banner-art{left:-40px;opacity:.65}}
