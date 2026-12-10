@@ -65,3 +65,27 @@
 @media(max-width:1050px){.hero.hero-light{gap:28px}.hero-light .hero-visual{height:310px}.hero-light .hero-trading-screen{padding:17px 18px 12px}.hero-light .screen-heading>span{font-size:12px}.hero-light .screen-ranges{gap:5px;font-size:9px}.hero-light .float-card.one{top:0;right:-5px}.hero-light .float-card.two{left:-10px;bottom:2px}}
 @media(max-width:760px){.hero.hero-light{gap:22px}.hero-light .hero-visual{height:310px;width:min(100%,410px);margin-top:8px}.hero-light .hero-trading-screen{width:calc(100% - 12px);transform:rotateY(9deg) rotateZ(-5deg);border-radius:19px}.hero-light .float-card.one{top:-2px;right:-5px}.hero-light .float-card.two{bottom:0;left:-5px}}
 @media(max-width:400px){.hero-light .hero-visual{height:285px}.hero-light .hero-trading-screen{padding:16px 14px 12px}.hero-light .screen-heading{margin-top:15px}.hero-light .screen-heading>span{font-size:11px}.hero-light .screen-ranges{gap:4px}.hero-light .float-card small{font-size:10px}.hero-light .hero-card-icon{width:30px;height:30px}}
+
+/* Transparent PNG artwork on a charcoal stage. */
+.hero.hero-dark-art{background:#101215;border:1px solid #ffffff08;box-shadow:none;grid-template-columns:1fr 1.08fr;min-height:450px;padding:38px 52px;gap:26px;overflow:hidden}
+.hero-dark-art:before{background:radial-gradient(ellipse at 24% 54%,#31373b70,transparent 58%),linear-gradient(112deg,#ffffff06,transparent 64%)}
+.hero-dark-art:after{width:340px;height:auto;left:13%;top:-120px;bottom:-120px;transform:skewX(-23deg);border:0;border-radius:0;background:linear-gradient(180deg,#ffffff03,#ffffff06,transparent);box-shadow:none}
+.hero-dark-art h1{color:#f3f5f7;font-size:clamp(32px,3.3vw,46px)}
+.hero-dark-art h1 span{color:#b3dfd3}
+.hero-dark-art .hero-copy p{color:#a1a7ad}
+.hero-dark-art .eyebrow{background:#ffffff04;border-color:#ffffff12;color:#b3c9bd}
+.hero-dark-art .signup{background:#1b1e22;border-color:#ffffff14;box-shadow:0 6px 20px #0001}
+.hero-dark-art .signup:focus-within{border-color:#48bc90;box-shadow:0 0 0 3px #48bc9014}
+.hero-dark-art .signup input{color:#edf4ef}
+.hero-dark-art .signup input::placeholder{color:#737c83}
+.hero-dark-art .signup .btn{background:#48bc90;color:#09291e;border-color:#48bc90;font-weight:700;box-shadow:none}
+.hero-dark-art .signup .btn:hover{background:#82ccb2;border-color:#82ccb2}
+.hero-dark-art .signup .btn:active{background:#147d67;color:#fff}
+.hero-dark-art .hero-notes{color:#7d878d}
+.hero-dark-art .hero-notes i{background:#5b6761}
+.hero-dark-art .hero-visual{height:385px;perspective:none;overflow:visible}
+.hero-dark-art .hero-png-art{display:block;width:113%;max-width:none;height:113%;object-fit:contain;filter:drop-shadow(0 22px 22px #0003);transform:translateX(6px)}
+@media(max-width:1050px){.hero.hero-dark-art{padding:32px 30px;gap:16px;min-height:410px}.hero-dark-art .hero-visual{height:330px}.hero-dark-art h1{font-size:35px}}
+@media(max-width:760px){.hero.hero-dark-art{grid-template-columns:1fr;padding:30px 24px 12px;gap:12px;min-height:0}.hero-dark-art .hero-visual{width:100%;height:auto;aspect-ratio:1.35;margin:0 auto}.hero-dark-art .hero-png-art{width:108%;height:108%;transform:none}.hero-dark-art h1{font-size:clamp(29px,5.8vw,40px)}.hero-dark-art:after{left:15%;width:180px}}
+
+.hero-dark-art .hero-png-art{width:100%;height:100%;min-height:0;max-height:100%;transform:none}
